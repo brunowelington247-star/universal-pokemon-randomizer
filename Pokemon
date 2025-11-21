@@ -1,0 +1,18 @@
+https://github.com/brunowelington247-star/universal-pokemon-randomizer.git
+git clone https://github.com/Dabomstew/universal-pokemon-randomizer.git
+Haunter (ID: 93) -> Gengar (ID: 94) por troca (trade)
+Haunter (ID: 93) -> Gengar (ID: 94) por nível 32
+// pseudocódigo para a modificação da evolução de Haunter em Fire Red
+
+// struct para a evolução
+struct Evolution {
+    int species;         // espécie alvo
+    int method;          // método de evolução (ex: 1 = level, 2 = trade, 3 = item)
+    int parameter;       // nível, item id, etc
+};
+
+// exemplo de entrada original
+Evolution haunter_evolution = {94, 2, 0};  // 94 = Gengar, método 2 = trade, parâmetro 0
+
+// modificado para nível 32
+Evolution haunter_evolution = {94, 1, 32};  // 1 = evolução por nível, 32 = nível 32
